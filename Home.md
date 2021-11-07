@@ -11,7 +11,7 @@ Git-flow를 사용하여 브랜치를 관리한다.
 
 ***
 
-## 브랜치 규칙
+## 브랜치 이름 규칙
 예)
 feature-login/이슈번호_loging_layout   
 
@@ -21,3 +21,16 @@ feature-login/이슈번호_loging_layout
 
 예)
 #이슈번호 login layout : 하단 바 생성
+
+## merge 규칙
+기능 브랜치로 merge할 경우 해당 기능 명으로 txt 파일을 만들고 Issue를 닫는 커밋을 생성한다.
+예)
+<1_main_layout>
+git checkout feature-main 
+git merge 1_main_layout
+vi feature-main.txt
+git add feature-main.txt
+git commit -m '#1 main layout : close #1'
+
+feature-main.txt 내용
+#1 main layout merge
